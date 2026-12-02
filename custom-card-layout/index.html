@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Card Layout</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <!-- ヘッダー -->
+  <header>
+   
+      <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <img src="img/logo.png" alt="" width="100px" height="100px" class="logo">
+     <!-- <div class="logo"></div> -->
+    <div class="carousel-item active">
+      <img src="https://img.magnific.com/free-photo/corporate-strategy-financial-growth-modern-business-environment_84443-73946.jpg?semt=ais_hybrid&w=740&q=80" class="d-block w-100" alt="..." height="800px">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>キャッチコピー（企業・サービス・製品を端的に表現）</h5>
+        <p>企業・サービス・製品が何かを補足するコピー企業・サービス・製品が何かを補足するコピー</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://nextexpand.co.jp/wp-content/uploads/2023/10/company-big-img-scaled.jpg" class="d-block w-100" alt="..."  height="800px">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>キャッチコピー（企業・サービス・製品を端的に表現）</h5>
+        <p>企業・サービス・製品が何かを補足するコピー企業・サービス・製品が何かを補足するコピー</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://isopra.co.jp/wp/wp-content/themes/isopra/img/articles_13.png" class="d-block w-100" alt="..." height="800px">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>キャッチコピー（企業・サービス・製品を端的に表現）</h5>
+        <p>企業・サービス・製品が何かを補足するコピー企業・サービス・製品が何かを補足するコピー</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+    </div>
+  </header>
+
+  <!-- 特徴セクション -->
+  <section>
+    <h2>
+      <span class="section-label">特徴</span>
+      <span class="section-title">私たちには選ばれる理由が3つあります</span>
+    </h2>
+
+    <div class="reason-cards">
+      <div class="card-reason-left">
+        <div class="card-reason-text">
+          <p>〇〇〇〇数、コストパフォーマンス、</p>
+          <p>〇〇〇〇率、共に〇〇年連続で業界No.1</p>
+        </div>
+      </div>
+      <div class="card-reason-middle">
+        <div class="card-reason-text">
+          <p>〇〇〇〇数、コストパフォーマンス、</p>
+          <p>〇〇〇〇率、共に〇〇年連続で業界No.1</p>
+        </div>
+      </div>
+      <div class="card-reason-right">
+        <div class="card-reason-text">
+          <p>〇〇〇〇数、コストパフォーマンス、</p>
+          <p>〇〇〇〇率、共に〇〇年連続で業界No.1</p>
+        </div>
+      </div>
+      <!-- 以下、.card-reasonを計3個に複製 -->
+    </div>
+
+    <button class="btn-detail">詳しく見る</button>
+  </section>
+
+  <!-- 機能セクション -->
+  <section>
+    <h2>
+      <span class="section-label">機能</span>
+      <span class="section-title">20を超える便利な機能をカスタマイズできます</span>
+    </h2>
+
+    <div class="func-cards">
+      <div class="card-func large">
+        <img class="card-func-icon" src="https://images.pexels.com/photos/38936751/pexels-photo-38936751.jpeg?cs=srgb&dl=pexels-chris-f-38966-38936751.jpg&fm=jpg" alt="">
+        <div class="card-func-text">
+          <h3>〇〇〇管理</h3>
+          <p>機能の簡単な概要を説明する文章機能の簡単な概要を説明する文章機能の簡単。</p>
+        </div>
+      </div>
+      <div class="card-func large">
+        <img class="card-func-icon" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbKsiruLHY0VikfJcwsZGBP0TcFXJQvEjgQTu9iivfJa7mwcgMDbadSJQ&s=10" alt="">
+        <div class="card-func-text">
+          <h3>〇〇〇管理</h3>
+          <p>機能の簡単な概要を説明する文章機能の簡単な概要を説明する文章機能の簡単。</p>
+        </div>
+      </div>
+      <!-- 以下、.card-func.largeを計2個に複製 -->
+
+      <div class="card-func small">
+        <img class="card-func-icon" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyH74HFV5_uRChp9yIwfVsWr0J3smQaGldkVmKA0nqf0BCOCI2PscahwQ&s=10" alt="">
+        <div class="card-func-text">
+          <h3>〇〇〇管理</h3>
+          <p>機能の簡単な概要を説明する文章。</p>
+        </div>
+      </div>
+      <div class="card-func small">
+        <img class="card-func-icon" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQorszRtpsNqpxHztqmbF8JVmi-gVK_MOyHUcURvCqceNQ89qrvZhU3mEtV&s=10" alt="">
+        <div class="card-func-text">
+          <h3>〇〇〇管理</h3>
+          <p>機能の簡単な概要を説明する文章。</p>
+        </div>
+      </div>
+      <div class="card-func small">
+        <img class="card-func-icon" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWI4kBhxUzMl5YbrsV3cQWnlaq7NJL-skNIgznPagZYemHft2sJEshK-c&s=10" alt="">
+        <div class="card-func-text">
+          <h3>〇〇〇管理</h3>
+          <p>機能の簡単な概要を説明する文章。</p>
+        </div>
+      </div>
+      <!-- 以下、card-func.smallを計3個に複製 -->
+    </div>
+
+    <button class="btn-detail">詳しく見る</button>
+  </section>
+
+  <!-- 事例セクション -->
+  <section style="margin: 0 auto;">
+    <h2>
+      <span class="section-label">事例</span>
+      <span class="section-title">業界を問わず100社以上にご利用いただいています</span>
+    </h2>
+
+    <div class="logo-corp-cards" style="width: 220px;height: 104px;">
+      <img class="card-logo logo_img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaamHp8CVxUS15vVV7lqHBZbSRbzn9R2OyOSROFZlPcJMmp0zVeLGRLgw&s=10" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 130px;padding: 0;height: 104px;">
+      <img class="card-logo logo_img1" src="https://www.logodee.com/wp-content/uploads/2025/12/Modern-simple-financial-business-corporate-logo-design.jpg" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 300px;height: 104px;">
+      <img class="card-logo logo_img2" src="https://assets.st-note.com/production/uploads/images/35811413/picture_pc_752989a1a9cf7e91590c64f3147a7401.png" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 220px;height: 104px;">
+      <img class="card-logo logo_img13" src="https://assets.st-note.com/production/uploads/images/35811505/rectangle_large_type_2_66b740ae552a8ed3ec8055f30031abe7.png" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards">
+      <img class="card-logo logo_img14" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSptrRD4w81TbV0sp12R1TE4INe56yX0a4uKhDBq7julKXPy9QoCama8kk&s=10" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 300px;height: 104px;">
+      <img class="card-logo logo_img3" src="https://www.shutterstock.com/image-vector/modern-creative-company-logo-design-260nw-2478828681.jpg" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards">
+      <img class="card-logo logo_img4" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbCH3InrIOVJlaa7FBK5Up0FSZpk_8eYDUagxT3obKt5x2hpLEvrllVaqf&s=10" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards">
+      <img class="card-logo logo_img5" src="https://i.insider.com/5cab80d92730ca58626b74dd?width=600&format=jpeg&auto=webp" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 470px;height: 104px;">
+      <img class="card-logo logo_img6" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKOUS_RzNojSWPZLJDKSAepAOFsvVBkrVTR3zxPOI5NyMNbC1DZ5UegoFx&s=10" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 330px;height: 104px;">
+      <img class="card-logo logo_img7" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2nbEvIeyxj-j1S46-0Opvr2sImtGT_iJxzW_A9zmppQ&s=10" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 430px;height: 104px;">
+      <img class="card-logo logo_img8" src="https://www.ouikitchen.com.hk/wp-content/uploads/2023/02/VendorLogo-Compac-scaled.jpg" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 320px;height: 104px;">
+      <img class="card-logo logo_img9" src="https://www.fpco.jp/dcms_media/image/ogp.png" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 330px;height: 104px;">
+      <img class="card-logo logo_img10" src="https://group.gmo/assets/images/pickup/29/1793185360198.png" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 220px;height: 104px;">
+      <img class="card-logo logo_img11" src="https://prtimes.jp/data/corp/108912/logo/pc-88a41d379a33c1e489963b1f1338ceb4-d3032c8564c691fd9c3746d521916ece.png?auto=avif" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    <div class="logo-corp-cards" style="width: 530px;height: 104px;">
+      <img class="card-logo logo_img12" src="https://www.komeri.com/include_html/top/bpr2020/top/img/rotation/ec_rota_009001036001.png" alt="">
+      <!-- 以下、.card-logoを計12個に複製 -->
+    </div>
+    
+    <button class="btn-detail">詳しく見る</button>
+  </section>
+
+  <!-- 求人セクション -->
+  <section>
+    <h2>
+      <span class="section-label">求人</span>
+      <span class="section-title">新しいパートナーを募集しています</span>
+    </h2>
+
+    <div class="recruit-cards">
+      <div class="card-recruit">
+        <img class="card-recruit-img" src="https://t4.ftcdn.net/jpg/14/61/87/19/360_F_1461871911_buUizXADGjrA1nx0pujthHvUYk1zcmaN.jpg" alt="">
+        <div class="card-recruit-content">
+          <div class="card-recruit-title">リーズナブルで多機能。利用開始後約1年で売り上げが150%増加。</div>
+          <div class="card-recruit-company">〇〇〇〇株式会社</div>
+          <dl class="card-recruit-info">
+            <dt>業種</dt>
+            <dd>製造業</dd>
+            <dt>従業員数</dt>
+            <dd>1～10人</dd>
+            <dt>課題</dt>
+            <dd>〇〇〇〇が短縮できない</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="card-recruit">
+        <img class="card-recruit-img" src="https://t4.ftcdn.net/jpg/10/27/14/73/360_F_1027147366_Vo3jyXVs3ZZ94G7tb9Huui2xq5Go21u3.jpg" alt="">
+        <div class="card-recruit-content">
+          <div class="card-recruit-title">リーズナブルで多機能。利用開始後約1年で売り上げが150%増加。</div>
+          <div class="card-recruit-company">〇〇〇〇株式会社</div>
+          <dl class="card-recruit-info">
+            <dt>業種</dt>
+            <dd>製造業</dd>
+            <dt>従業員数</dt>
+            <dd>1～10人</dd>
+            <dt>課題</dt>
+            <dd>〇〇〇〇が短縮できない</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="card-recruit">
+        <img class="card-recruit-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnAno88tuyOwZ8czkPFarGglvYgsNrak9zB7njGz0b8oslUbV44GnoA_g&s=10" alt="">
+        <div class="card-recruit-content">
+          <div class="card-recruit-title">リーズナブルで多機能。利用開始後約1年で売り上げが150%増加。</div>
+          <div class="card-recruit-company">〇〇〇〇株式会社</div>
+          <dl class="card-recruit-info">
+            <dt>業種</dt>
+            <dd>製造業</dd>
+            <dt>従業員数</dt>
+            <dd>1～10人</dd>
+            <dt>課題</dt>
+            <dd>〇〇〇〇が短縮できない</dd>
+          </dl>
+        </div>
+      </div>
+      <!-- 以下、.card-recruitを計3個に複製 -->
+    </div>
+
+    <button class="btn-detail">詳しく見る</button>
+  </section>
+
+  <!-- フッター -->
+  <footer>
+    <p>&copy; 2026 Card Layout</p>
+  </footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>
